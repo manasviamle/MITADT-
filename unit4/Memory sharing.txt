@@ -1,0 +1,26 @@
+include <stdio.h>
+
+union data
+{
+    int i;
+    float f;
+    char ch;
+};
+
+int main()
+{
+    union data d;
+
+    printf("Size of union: %lu bytes\n", sizeof(d));
+
+    d.i = 10;
+    printf("\nInteger: %d", d.i);
+
+    d.f = 20.5;
+    printf("\nFloat: %.2f", d.f);
+
+    d.ch = 'A';
+    printf("\nCharacter: %c", d.ch);
+
+    return 0;
+}
