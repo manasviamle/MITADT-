@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    int *p;
+    int **q;
+
+    p = &a;
+    q = &p;
+
+    printf("Value of variable: %d", a);
+    printf("\nValue using pointer: %d", *p);
+    printf("\nValue using double pointer: %d", **q);
+
+    printf("\n\nAddress of variable: %p", (void*)&a);
+    printf("\nAddress stored in pointer: %p", (void*)p);
+    printf("\nAddress stored in double pointer: %p", (void*)q);
+
+    return 0;
+}
