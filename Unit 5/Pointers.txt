@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    int *p;
+
+    p = &a;
+
+    printf("Value of variable: %d", a);
+    printf("\nAddress of variable: %p", (void*)&a);
+
+    printf("\n\nValue using pointer: %d", *p);
+    printf("\nAddress using pointer: %p", (void*)p);
+
+    return 0;
+}
